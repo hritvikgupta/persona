@@ -17,13 +17,13 @@ Wrap any component once. Let an LLM read its state, mutate its props, and drive 
 
 ## ✨ See it in action
 
-https://github.com/hritvikgupta/persona/raw/main/assets/demo.mp4
-
 <p align="center">
-  <video src="https://github.com/hritvikgupta/persona/raw/main/assets/demo.mp4" autoplay loop muted playsinline width="800" controls>
-    <a href="./assets/demo.mp4">▶ Watch the demo</a>
-  </video>
+  <a href="./assets/demo.mp4">
+    <img src="./assets/demo.gif" alt="Persona demo" width="800" />
+  </a>
 </p>
+
+<p align="center"><sub>▶ <a href="./assets/demo.mp4">Watch the full-quality video</a></sub></p>
 
 ---
 
@@ -88,27 +88,27 @@ That's it. The agent can now read `{ title, subtitle, ctaLabel }` and push new v
 
 ### 1. 90-second tour — what Persona does and why it exists
 
-https://github.com/hritvikgupta/persona/raw/main/assets/tour.mp4
+<a href="./assets/tour.mp4"><img src="./assets/tour.gif" alt="Tour" width="720" /></a>
 
-<video src="https://github.com/hritvikgupta/persona/raw/main/assets/tour.mp4" controls width="720"></video>
+[▶ Watch in full quality](./assets/tour.mp4)
 
 ### 2. Wrapping your first component — `withAgent` in 2 minutes
 
-https://github.com/hritvikgupta/persona/raw/main/assets/withAgent.mp4
+<a href="./assets/withAgent.mp4"><img src="./assets/withAgent.gif" alt="withAgent walkthrough" width="720" /></a>
 
-<video src="https://github.com/hritvikgupta/persona/raw/main/assets/withAgent.mp4" controls width="720"></video>
+[▶ Watch in full quality](./assets/withAgent.mp4)
 
 ### 3. Screen control — letting the agent navigate and act
 
-https://github.com/hritvikgupta/persona/raw/main/assets/screen-control.mp4
+<a href="./assets/screen-control.mp4"><img src="./assets/screen-control.gif" alt="Screen control" width="720" /></a>
 
-<video src="https://github.com/hritvikgupta/persona/raw/main/assets/screen-control.mp4" controls width="720"></video>
+[▶ Watch in full quality](./assets/screen-control.mp4)
 
 ### 4. CopilotRail — the floating chat surface
 
-https://github.com/hritvikgupta/persona/raw/main/assets/copilot-rail.mp4
+<a href="./assets/copilot-rail.mp4"><img src="./assets/copilot-rail.gif" alt="CopilotRail" width="720" /></a>
 
-<video src="https://github.com/hritvikgupta/persona/raw/main/assets/copilot-rail.mp4" controls width="720"></video>
+[▶ Watch in full quality](./assets/copilot-rail.mp4)
 
 ---
 
