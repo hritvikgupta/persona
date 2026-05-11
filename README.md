@@ -106,7 +106,8 @@ That's it. The agent can now read `{ title, subtitle, ctaLabel }` and push new v
 
 ## Core API
 
-### `<AgentProvider>`
+### AgentProvider
+
 Root provider. Holds the agent connection and the in-memory state bus.
 
 | Prop | Type | Description |
@@ -115,29 +116,36 @@ Root provider. Holds the agent connection and the in-memory state bus.
 | `userId` | `string?` | Stable identifier for tracking + personalization. |
 | `headers` | `Record<string,string>?` | Extra headers attached to every agent request. |
 
-### `withAgent(Component, opts)`
+### withAgent(Component, opts)
+
 HOC. Wraps a component so its props can be read and patched by the agent.
 
 ```tsx
 withAgent(MyComponent, { componentId: "unique-id" });
 ```
 
-### `useScreenControl(opts)`
+### useScreenControl(opts)
+
 Expose screen-level actions (navigate, scroll, open modal, etc.) the agent can invoke.
 
-### `useScreenState(opts)`
+### useScreenState(opts)
+
 Publish read-only screen state up to the agent (current route, selected item, etc.).
 
-### `useScreenActions(opts)`
+### useScreenActions(opts)
+
 Register typed action handlers the agent can call by name.
 
-### `useElementRegistry(opts)`
+### useElementRegistry(opts)
+
 Let the agent address individual DOM elements within a component.
 
-### `useAgentTracker(opts)`
+### useAgentTracker(opts)
+
 Emit `click` / `view` / custom analytics events back to the agent for personalization signals.
 
-### `<CopilotRail>`
+### CopilotRail
+
 Optional floating chat panel UI. Pure presentation — drop it in if you don't want to build your own.
 
 Full API reference is inline in [`src/types.ts`](./src/types.ts).
