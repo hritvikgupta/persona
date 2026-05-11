@@ -6,6 +6,8 @@
 
 Wrap any component once. Let an LLM read its state, mutate its props, and drive it in real time — without ever touching your render code.
 
+[**Website**](https://personalayout.com) · [**Documentation**](https://personalayout.com/docs) · [**npm**](https://www.npmjs.com/package/@personalayout/sdk) · [**Demo**](https://personalayout-demo.vercel.app)
+
 [![npm](https://img.shields.io/npm/v/@personalayout/sdk.svg)](https://www.npmjs.com/package/@personalayout/sdk)
 [![license](https://img.shields.io/npm/l/@personalayout/sdk.svg)](./LICENSE)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@personalayout/sdk)](https://bundlephobia.com/package/@personalayout/sdk)
@@ -15,7 +17,7 @@ Wrap any component once. Let an LLM read its state, mutate its props, and drive 
 
 ---
 
-## ✨ See it in action
+## See it in action
 
 <p align="center">
   <a href="./assets/demo.mp4">
@@ -23,19 +25,17 @@ Wrap any component once. Let an LLM read its state, mutate its props, and drive 
   </a>
 </p>
 
-<p align="center"><sub>▶ <a href="./assets/demo.mp4">Watch the full-quality video</a></sub></p>
-
 ---
 
 ## Why Persona?
 
 Building "AI-personalized" or "agentic" UIs today means rewriting components to consume bespoke state machines, message buses, and prop adapters. **Persona inverts that.**
 
-- 🎯 **Drop-in.** One `withAgent(Component)` wrap. Your component renders exactly the same.
-- 🧠 **Agent-native.** The LLM gets a typed view of your component's state and a typed surface to mutate it — no string-templating hacks.
-- 🔁 **Bidirectional.** Components publish state up; the agent pushes prop patches down. Both directions are streamed.
-- 🧱 **Framework-agnostic backend.** Bring your own LLM, your own server, your own auth. The SDK only defines the wire contract.
-- 🪶 **~12 files, no runtime bloat.** No Redux, no zustand, no provider explosion.
+- **Drop-in.** One `withAgent(Component)` wrap. Your component renders exactly the same.
+- **Agent-native.** The LLM gets a typed view of your component's state and a typed surface to mutate it — no string-templating hacks.
+- **Bidirectional.** Components publish state up; the agent pushes prop patches down. Both directions are streamed.
+- **Framework-agnostic backend.** Bring your own LLM, your own server, your own auth. The SDK only defines the wire contract.
+- **~12 files, no runtime bloat.** No Redux, no zustand, no provider explosion.
 
 ---
 
@@ -84,31 +84,23 @@ That's it. The agent can now read `{ title, subtitle, ctaLabel }` and push new v
 
 ---
 
-## 🎥 Walkthroughs
+## Walkthroughs
 
 ### 1. 90-second tour — what Persona does and why it exists
 
-<a href="./assets/tour.mp4"><img src="./assets/tour.gif" alt="Tour" width="720" /></a>
-
-[▶ Watch in full quality](./assets/tour.mp4)
+<img src="./assets/tour.gif" alt="Tour" width="720" />
 
 ### 2. Wrapping your first component — `withAgent` in 2 minutes
 
-<a href="./assets/withAgent.mp4"><img src="./assets/withAgent.gif" alt="withAgent walkthrough" width="720" /></a>
-
-[▶ Watch in full quality](./assets/withAgent.mp4)
+<img src="./assets/withAgent.gif" alt="withAgent walkthrough" width="720" />
 
 ### 3. Screen control — letting the agent navigate and act
 
-<a href="./assets/screen-control.mp4"><img src="./assets/screen-control.gif" alt="Screen control" width="720" /></a>
-
-[▶ Watch in full quality](./assets/screen-control.mp4)
+<img src="./assets/screen-control.gif" alt="Screen control" width="720" />
 
 ### 4. CopilotRail — the floating chat surface
 
-<a href="./assets/copilot-rail.mp4"><img src="./assets/copilot-rail.gif" alt="CopilotRail" width="720" /></a>
-
-[▶ Watch in full quality](./assets/copilot-rail.mp4)
+<img src="./assets/copilot-rail.gif" alt="CopilotRail" width="720" />
 
 ---
 
